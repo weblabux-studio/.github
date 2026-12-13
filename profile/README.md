@@ -1,6 +1,6 @@
 # WebLab UX
 
-**Smart design. Modern technology. Custom built.**
+**Smart design. Intelligent technology. Custom built.**
 
 We are a digital design and development studio founded on human-centered design principles and modern technology stacks.
 

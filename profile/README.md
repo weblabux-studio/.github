@@ -1,6 +1,6 @@
 # WebLab UX
 
-**Smart Design meets Intelligent Technology.**
+**Smart Design meets Intelligent Technology**
 
 WebLab UX is an independent digital design and development studio operating at the intersection of human-centered design, modern engineering, and intelligent technology.
 
